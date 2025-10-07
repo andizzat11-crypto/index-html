@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nusantara Football Talent Search</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Header -->
+  <header class="bg-white shadow p-4 flex justify-between items-center">
+    <h1 class="text-xl font-bold text-blue-600">Nusantara Football</h1>
+    <nav>
+      <ul class="flex gap-6 font-medium">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#impact">Impact</a></li>
+        <li><a href="#programs">Programs</a></li>
+        <li><a href="#regions">Regions</a></li>
+        <li><a href="#partners">Partners</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative bg-gray-900 text-white">
+    <img src="assets/photos/gbk.jpg" alt="GBK Stadium" class="w-full h-[400px] object-cover opacity-50">
+    <div class="absolute inset-0 flex flex-col items-center justify-center text-center">
+      <h2 class="text-4xl font-bold">Nusantara Football Talent Search</h2>
+      <p class="mt-2">Discovering the next generation of Indonesian football stars</p>
+      <img src="assets/photos/indonesianflag.png" alt="Indonesian Flag" class="mt-4 w-16">
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="p-10 text-center">
+    <h2 class="text-2xl font-bold mb-4">About Us</h2>
+    <p class="max-w-2xl mx-auto">
+      Nusantara Football is an initiative under PSSI to scout young talents across Indonesia, 
+      ensuring the regeneration of football in our nation.
+    </p>
+    <img src="assets/photos/rizkyridho.jpg" alt="Rizky Ridho" class="mx-auto mt-6 w-48 rounded-lg shadow-lg">
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="p-10 bg-gray-100">
+    <h2 class="text-2xl font-bold text-center mb-6">Our Services</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="p-6 bg-white shadow rounded-lg">Talent Scouting</div>
+      <div class="p-6 bg-white shadow rounded-lg">Training Programs</div>
+      <div class="p-6 bg-white shadow rounded-lg">Partnerships with Clubs</div>
+    </div>
+  </section>
+
+  <!-- Impact -->
+  <section id="impact" class="p-10 text-center">
+    <h2 class="text-2xl font-bold mb-4">Our Impact</h2>
+    <div class="flex justify-center gap-10">
+      <div>
+        <h3 class="text-3xl font-bold text-blue-600">500+</h3>
+        <p>Talents Discovered</p>
+      </div>
+      <div>
+        <h3 class="text-3xl font-bold text-blue-600">30+</h3>
+        <p>Programs Conducted</p>
+      </div>
+      <div>
+        <h3 class="text-3xl font-bold text-blue-600">2000+</h3>
+        <p>People Joined Selection</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Programs -->
+  <section id="programs" class="p-10 bg-gray-100">
+    <h2 class="text-2xl font-bold text-center mb-6">Our Programs</h2>
+    <ul class="list-disc list-inside max-w-xl mx-auto">
+      <li>Regional Talent Selection</li>
+      <li>Football Camps & Training</li>
+      <li>Partnership with Professional Clubs</li>
+    </ul>
+  </section>
+
+  <!-- Regions -->
+  <section id="regions" class="p-10">
+    <h2 class="text-2xl font-bold text-center mb-6">Regions & Clubs</h2>
+    <div class="grid md:grid-cols-3 gap-6 text-center">
+      <div class="p-6 bg-white shadow rounded-lg">
+        <h3 class="font-bold">Java & Sumatra</h3>
+        <img src="assets/logos/persib.png" class="mx-auto mt-4 h-16">
+      </div>
+      <div class="p-6 bg-white shadow rounded-lg">
+        <h3 class="font-bold">Sulawesi, Maluku & Papua</h3>
+        <img src="assets/logos/psm.png" class="mx-auto mt-4 h-16">
+      </div>
+      <div class="p-6 bg-white shadow rounded-lg">
+        <h3 class="font-bold">Bali, Kalimantan & Nusa Tenggara</h3>
+        <img src="assets/logos/baliunited.png" class="mx-auto mt-4 h-16">
+      </div>
+    </div>
+  </section>
+
+  <!-- Partners -->
+  <section id="partners" class="p-10 bg-gray-100 text-center">
+    <h2 class="text-2xl font-bold mb-6">Partners</h2>
+    <div class="flex justify-center gap-10">
+      <img src="assets/logos/pssi.png" alt="PSSI" class="h-16">
+      <img src="assets/logos/persib.png" alt="Persib" class="h-16">
+      <img src="assets/logos/psm.png" alt="PSM Makassar" class="h-16">
+      <img src="assets/logos/baliunited.png" alt="Bali United" class="h-16">
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="p-10 text-center">
+    <h2 class="text-2xl font-bold mb-4">Contact Us</h2>
+    <p>If you want to join the selection, reach out to us below:</p>
+    <form class="mt-6 max-w-md mx-auto bg-white shadow p-6 rounded-lg">
+      <input type="text" placeholder="Your Name" class="w-full p-2 border rounded mb-4">
+      <input type="email" placeholder="Your Email" class="w-full p-2 border rounded mb-4">
+      <textarea placeholder="Message" class="w-full p-2 border rounded mb-4"></textarea>
+      <button class="bg-blue-600 text-white px-4 py-2 rounded">Send</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white text-center p-4">
+    <p>&copy; 2025 Nusantara Football | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
